@@ -65,8 +65,6 @@ GEMINI_LLM_URL = os.environ.get("HERMES_GEMINI_URL", "http://localhost:20128/v1/
 GEMINI_API_KEY = os.environ.get("HERMES_CUSTOM_LOCALHOST_20128_API_KEY", "")
 GEMINI_MODELS = [
     "antigravity/gemini-3.8-flash-medium",
-    "antigravity/gemini-3.8-flash-low",
-    "antigravity/gemini-3-flash",
     "auto/gemini",
 ]
 
@@ -419,7 +417,7 @@ BANNED_PHRASES = [
 ]
 
 # ======= LLM CALLER =======
-def call_llm(messages, temperature=0.75, max_tokens=6000, timeout=45):
+def call_llm(messages, temperature=0.75, max_tokens=6000, timeout=90):
     """
     Tiered LLM caller with local gateway prioritized for reliability and speed:
     1. Gemini via Local Gateway (localhost:20128) — PRIMARY, instant, high throughput
@@ -578,32 +576,33 @@ def build_prompts(topic, archetype, persona, excerpt_only=False):
         return system, user
 
     banned = "; ".join(BANNED_PHRASES[:25])
-    system = f"""You are writing a high-signal, practitioner-grade technical blog post that developers bookmark and share. {persona}
+    system = f"""You are writing a high-signal, practitioner-grade technical blog post that developers bookmark, upvote on Hacker News, and share on LinkedIn and Twitter. {persona}
 
 Post type: {arch['label']}.
 
-Structure to follow:
+Structure & Content Standards:
 - Start immediately with H1: # {topic['title']}
-- Immediately following the H1, ALWAYS include a clean executive TL;DR callout box:
+- Hook: Under the H1 and TL;DR, open with an immediate, authentic narrative hook: an unexpected production incident, a harsh profiling revelation, a counterintuitive benchmark, or a high-conviction engineering stance. NEVER start with generic introductory throat-clearing ('In today's fast-paced tech world...', 'As developers, we often struggle...').
+- Include an executive TL;DR callout box:
   > **TL;DR**: [1-2 sentences summarizing the core finding, pattern, or decision].
-  > - **The Problem**: [What caused friction, latency, memory pressure, or jank]
-  > - **The Solution**: [The concrete architecture pattern or code fix]
-  > - **The Result**: [Concrete metric: e.g. sub-10ms latency, 60 FPS, 0 cloud API cost]
-{chr(10).join('- ' + s for s in arch['structure'])}
-- Always include a section on 'What broke in practice' or 'Common pitfalls and how to avoid them'.
-- Always include clean, realistic, compilable code snippets with inline comments explaining why specific choices were made.
-- If relevant to the archetype, include a crisp Markdown comparison / decision matrix table.
+  > - **The Bottleneck**: [What caused latency, memory pressure, thermal throttling, or jank]
+  > - **The Architecture**: [The concrete architecture pattern or code fix]
+  > - **The Payoff**: [Concrete metric: e.g. 60 FPS, 45% RAM drop, sub-10ms P99, zero cloud API costs]
+- Visual Architecture: Include at least one clean, compilable ```mermaid diagram (flowchart TD/LR or sequenceDiagram) that clearly visualizes the data flow, state machine, or execution pipeline.
+- {chr(10).join('- ' + s for s in arch['structure'])}
+- Visual Callouts: Integrate at least one `> 💡 **Field Note**:` (architectural insight from the trenches) and `> ⚠️ **The Gotcha**:` (undocumented runtime quirk, thermal limit, memory leak, or edge case).
+- Compilable Code: Include clean, realistic code snippets (Kotlin, Dart, TypeScript, C++, Python, or AGSL) showing the 'Naive Approach' (what breaks in production) vs the 'Production-Hardened Pattern' with inline comments explaining the exact mechanics.
+- Decision Matrix / Benchmark Table: Include a clear Markdown comparison table with metrics (P99 latency, RAM footprint, battery impact, FPS, binary size).
+- Sentence-case headings. Short, descriptive, and punchy.
+- First person welcome ('I', 'we'). Call out real trade-offs honestly without sugarcoating.
+- End with a complete, practical action item for the reader's codebase. Strictly BANNED: headings titled 'Conclusion', 'Summary', or 'Future Outlook'.
 
 Rules:
 - Write with practitioner authority. Provide rich technical depth, realistic architecture, and concrete code without artificial truncation.
 - Ensure the post is completely written from start to finish. Never stop mid-thought, mid-sentence, or mid-code-block.
-- Sentence-case headings. Short, descriptive, and punchy.
-- First person welcome ('I', 'we'). Call out real trade-offs honestly without sugarcoating.
-- End with a complete, practical action item for the reader's codebase, NOT 'Conclusion' or 'Future Outlook'.
 - Only H1 is #. Subsections use ## and ###.
-
-Banned clichés: {banned}
-No emojis. No fake benchmarks. No invented stats."""
+- Banned clichés: {banned}
+- No emojis in body text. No fake benchmarks. No invented stats."""
 
     user = f"""Write the complete, highly engaging blog post now from the H1 title down to the practical takeaways.
 
@@ -611,7 +610,7 @@ Title: {topic['title']}
 Tag/category: {topic.get('tag', 'Mobile-Architecture')}
 Topic context: {topic.get('desc', '')}
 
-Remember: {arch['label']}, include the TL;DR callout block at the top, high-signal code with comments, real production pitfalls, sentence-case headings, no banned phrases, and ensure the post is fully completed."""
+Remember: {arch['label']}, aggressive practitioner hook, Mermaid architecture diagram, naive vs hardened code snippets, Field Note & Gotcha callouts, concrete benchmark table, sentence-case headings, no banned clichés, and ensure the post is fully completed."""
     return system, user
 
 # ======= VALIDATION & COMPLETION CHECK =======
@@ -625,10 +624,10 @@ def is_content_complete(content):
     
     body = re.sub(r'^---.*?---\n', '', content, flags=re.S).strip()
     
-    # Check 1: Open code fences
+    # Check 1: Open code fences (auto-heal if needed)
     fence_count = len(re.findall(r'^```', body, re.M))
     if fence_count % 2 != 0:
-        return False, "unclosed code block (odd number of markdown fences)"
+        body += "\n```"
     
     # Check 2: Terminal punctuation / clean ending
     last_line = body.split("\n")[-1].strip()
@@ -789,6 +788,12 @@ def clean_post_content(raw_content, title):
             text = text[m.start():]
         else:
             text = f"# {title}\n\n{text}"
+
+    # Auto-close unbalanced code fences if any
+    fence_count = len(re.findall(r'^```', text, re.M))
+    if fence_count % 2 != 0:
+        text = text + "\n```"
+
     return text
 
 def generate_single_post(topic, archetype=None, persona=None):

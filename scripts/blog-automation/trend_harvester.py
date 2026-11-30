@@ -195,6 +195,41 @@ def harvest_and_rank():
         json.dump({"updated_at": datetime.now(timezone.utc).isoformat(), "radar_topics": items}, f, indent=2)
         
     log(f"Successfully saved {len(items)} curated trending topics to {RADAR_OUTPUT_PATH}")
+
+    # Synchronize top viral topics directly into active topic pool (~/.hermes/cron/topics.json)
+    try:
+        active_data = {"trending_topics": []}
+        if os.path.exists(TOPICS_JSON_PATH):
+            with open(TOPICS_JSON_PATH, "r", encoding="utf-8") as f:
+                active_data = json.load(f)
+        current_list = active_data.get("trending_topics", [])
+        existing_titles = {t.get("title", "").strip().lower() for t in current_list}
+        
+        synced = 0
+        for item in items:
+            t_title = item.get("title", "").strip()
+            if not t_title or t_title.lower() in existing_titles:
+                continue
+            cat = item.get("category", "Mobile-Architecture")
+            tags = item.get("tags", ["Tech", "Engineering"])
+            tag_name = tags[0] if tags else cat
+            current_list.insert(0, {
+                "title": t_title,
+                "tag": tag_name,
+                "category": cat,
+                "desc": item.get("desc", ""),
+                "keywords": tags,
+                "virality_score": item.get("virality_score", 8.0)
+            })
+            existing_titles.add(t_title.lower())
+            synced += 1
+
+        with open(TOPICS_JSON_PATH, "w", encoding="utf-8") as f:
+            json.dump({"trending_topics": current_list}, f, indent=2)
+        log(f"Synced {synced} fresh high-virality topics into active pool ({TOPICS_JSON_PATH})")
+    except Exception as e:
+        log(f"Warning: Failed to sync with topics.json: {e}")
+
     return items
 
 if __name__ == "__main__":

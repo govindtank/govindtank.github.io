@@ -2094,6 +2094,63 @@
         ],
         "url": "https://govindtank.github.io/blog/powersync-vs-automerge-vs-electricsql-which-local-first-sync-survives-spotty-2g"
       }
+    },
+    "powersync-vs-electricsql-vs-automerge-10000-offline-conflict-mutations-benchmarked": {
+      "title": "PowerSync vs ElectricSQL vs Automerge: 10,000 Offline Conflict Mutations Benchmarked",
+      "date": "November 26, 2026",
+      "tag": "Architecture",
+      "wordCount": 1702,
+      "status": "published",
+      "social": {
+        "short_title": "\u26a1 10k Offline Mutations: Which Sync Survives?",
+        "description": "CRDTs eat memory under heavy writes. We pushed PowerSync, ElectricSQL, and Automerge to the limit so you don't have to.",
+        "tags": [
+          "#SoftwareArchitecture",
+          "#Database",
+          "#CRDT",
+          "#WebDev",
+          "#LocalFirst"
+        ],
+        "url": "https://govindtank.github.io/blog/powersync-vs-electricsql-vs-automerge-10000-offline-conflict-mutations-benchmarked"
+      }
+    },
+    "zero-copy-audiovideo-on-android-high-performance-pipelines-with-ndk-and-anativewindow": {
+      "title": "Zero-Copy Audio/Video on Android: High-Performance Pipelines with NDK and ANativeWindow",
+      "date": "November 30, 2026",
+      "tag": "Mobile-Architecture",
+      "wordCount": 1153,
+      "status": "published",
+      "social": {
+        "short_title": "\u26a1 Stop Copying Frames: Zero-Copy AV on Android",
+        "description": "JNI crossings murder 120fps pipelines. Bypass the JVM with Oboe, AHardwareBuffer, and ANativeWindow to ship frames directly to the GPU.",
+        "tags": [
+          "#AndroidDev",
+          "#NDK",
+          "#CPlusPlus",
+          "#Performance",
+          "#MobileDev"
+        ],
+        "url": "https://govindtank.github.io/blog/zero-copy-audiovideo-on-android-high-performance-pipelines-with-ndk-and-anativewindow"
+      }
+    },
+    "flutter-329-dart-37-milestone-impeller-vulkan-parity-and-production-wasm-benchmarks": {
+      "title": "Flutter 3.29 & Dart 3.7 Milestone: Impeller Vulkan Parity and Production WASM Benchmarks",
+      "date": "November 30, 2026",
+      "tag": "Flutter",
+      "wordCount": 1839,
+      "status": "published",
+      "social": {
+        "short_title": "\u26a1 Zero Jank: Flutter 3.29 & Dart 3.7",
+        "description": "Impeller Vulkan hits parity to kill Android shader compilation jank. Dart WASM drops web TTIs to sub-second with native SIMD.",
+        "tags": [
+          "#Flutter",
+          "#DartLang",
+          "#WebAssembly",
+          "#AndroidDev",
+          "#MobileDev"
+        ],
+        "url": "https://govindtank.github.io/blog/flutter-329-dart-37-milestone-impeller-vulkan-parity-and-production-wasm-benchmarks"
+      }
     }
   },
   "images": {
