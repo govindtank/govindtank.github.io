@@ -2151,6 +2151,25 @@
         ],
         "url": "https://govindtank.github.io/blog/flutter-329-dart-37-milestone-impeller-vulkan-parity-and-production-wasm-benchmarks"
       }
+    },
+    "the-15-minute-thermal-wall-running-gemma-4-e2b-it-on-snapdragon-8-gen-3-vs-exynos": {
+      "title": "The 15-Minute Thermal Wall: Running Gemma-4-E2B-it on Snapdragon 8 Gen 3 vs Exynos",
+      "date": "November 30, 2026",
+      "tag": "EdgeAI",
+      "wordCount": 1609,
+      "status": "published",
+      "social": {
+        "short_title": "\ud83d\udd25 Gemma-4 Hits the 15-Min Thermal Wall",
+        "description": "Your on-device LLM throttles at min 15. We benched SD8 Gen 3 vs Exynos INT4 to see who melts first\u2014and how LiteRT delegates dodge the cliff.",
+        "tags": [
+          "#EdgeAI",
+          "#AndroidDev",
+          "#MachineLearning",
+          "#Snapdragon",
+          "#LiteRT"
+        ],
+        "url": "https://govindtank.github.io/blog/the-15-minute-thermal-wall-running-gemma-4-e2b-it-on-snapdragon-8-gen-3-vs-exynos"
+      }
     }
   },
   "images": {
