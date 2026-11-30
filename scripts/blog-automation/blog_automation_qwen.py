@@ -75,7 +75,7 @@ GIT_USER_NAME = "Govind Tank"
 GIT_USER_EMAIL = "govindtank600@gmail.com"
 
 MIN_WORDS = 450
-ARCHETYPE_HISTORY = 3
+ARCHETYPE_HISTORY = 5
 MAX_LLM_ATTEMPTS = 3
 
 def log(msg):
@@ -266,9 +266,11 @@ Output ONLY valid JSON."""
 
 SKILL_WEIGHTS = {
     "flutter": 4, "dart": 4, "android": 4, "jetpack": 4, "compose": 4, "material you": 4,
-    "kotlin": 3, "kmp": 4, "edge ai": 4, "npu": 4, "onnx": 4, "llama.cpp": 4, "gguf": 4,
-    "quantization": 3, "agentic": 4, "mcp": 4, "agents": 3, "crdt": 4, "local-first": 4,
-    "fastapi": 3, "react": 2, "vite": 2, "opengl": 3, "live wallpaper": 3
+    "kotlin": 3, "kmp": 4, "edge ai": 5, "npu": 5, "onnx": 4, "llama.cpp": 5, "gguf": 5,
+    "quantization": 4, "agentic": 4, "mcp": 4, "agents": 3, "crdt": 4, "local-first": 4,
+    "fastapi": 3, "react": 2, "vite": 2, "opengl": 3, "live wallpaper": 3,
+    "ollite": 5, "vlm": 5, "gemma": 5, "darvas": 5, "camerax": 4, "impeller": 5, "vulkan": 5,
+    "wasm": 5, "isolate": 4, "thermal": 4, "biometric": 4, "teardown": 4, "benchmark": 4
 }
 
 def score_topic(topic):
@@ -364,13 +366,49 @@ ARCHETYPES = {
         "structure": [
             "Opening hook: the incident or pain point, told from your perspective. First person ('I').",
             "The setup: what the system was, what we assumed.",
-            "The failure moment: the symptom, the panic, the wrong guesses first.",
+            "The failure moment: the symptom, the panic, the wrong guesses first. Use a <details><summary>View Raw Trace / Crash Log</summary>...collapsible trace...</details> if showing raw logcat or heap dump.",
             "The actual fix: the debugging path, tools used, the aha moment.",
-            "The fix in code: 1-2 code blocks.",
+            "The fix in code: include a clean ```diff block showing the exact naive lines removed (-) and patched production lines (+).",
             "Lessons: what I'd do differently, bulleted.",
             "Closing: practical takeaway for the reader, 1-2 sentences.",
         ],
         "notes": "Specific beats dramatic. Real error messages, real timestamps, real stack traces read human. Don't invent heroic endings.",
+    },
+    "benchmark-duel": {
+        "label": "hardware-level head-to-head benchmark duel",
+        "structure": [
+            "Opening hook: the architectural dilemma between two competing runtimes, libraries, or acceleration stacks.",
+            "Hardware & test rig specification: state the real test devices (Motorola Edge 50 Pro Snapdragon 7 Gen 3 / Samsung Galaxy M34 Exynos 1280).",
+            "Hardware telemetry card: a ```telemetry block with thermal state, RAM RSS, and execution speed.",
+            "Visual benchmark block: a ```benchmark block with exact latency, FPS, or throughput numbers.",
+            "Forensic breakdown: flamegraph analysis, memory allocation bottlenecks, or driver synchronization stalls.",
+            "The architectural verdict: when to choose which and why (no fence-sitting).",
+        ],
+        "notes": "Real profiling numbers beat theoretical hype. Dissect why one stack beat the other at the driver/kernel level.",
+    },
+    "protocol-teardown": {
+        "label": "reverse-engineering & protocol teardown",
+        "structure": [
+            "Opening hook: the black box—why an undocumented API, legacy WebForms system, or mobile protocol needed reverse engineering.",
+            "Packet analysis & payload trace: inspecting network frames, cryptographic hashing (CryptoJS, HMAC), or binary serialization.",
+            "Architecture flow: a clean ```mermaid sequenceDiagram or flowchart visualizing the handshake or state machine.",
+            "The headless implementation: clean, production-ready minimal code to bypass the barrier.",
+            "Production hazards: a > ⚠️ **Production Hazard**: callout covering session timeouts, modal popups, rate limits, and defenses.",
+            "Closing: practical architectural takeaway, 2-3 sentences.",
+        ],
+        "notes": "Show the real reverse-engineering detective work. Decompilation clues and payload dumps read authentic.",
+    },
+    "contrarian-rfc": {
+        "label": "contrarian architectural RFC / deleting the library",
+        "structure": [
+            "Opening hook: the bold thesis—why we deleted a bloated popular library in favor of a 50-line clean pattern.",
+            "The hidden baggage: bundle size, build times, transitive dependencies, GC pauses, or mental overhead.",
+            "The code patch: a ```diff block with removed lines in red (-) and added clean lines in green (+).",
+            "Benchmark proof: a ```benchmark block showing cold start time, binary size, or memory consumption before vs after.",
+            "Honest counterarguments: when the popular library actually makes sense.",
+            "Closing: practical rule of thumb for reader's tech stack, 2-3 sentences.",
+        ],
+        "notes": "Radical simplicity. Defend the minimal solution with hard metrics, not dogma.",
     },
     "roundup": {
         "label": "roundup with verdicts",
@@ -407,7 +445,7 @@ BANNED_PHRASES = [
     "comprehensive technical deep-dive", "comprehensive deep dive", "in today's fast-paced",
     "evolving landscape", "delve into", "seamless", "game-changer", "revolutionize", "revolutionizing",
     "unlock the", "harness the power", "it is important to note", "it's worth noting", "it's important to note",
-    "In conclusion", "Furthermore", "Moreover", "Additionally,", "🚀", "💡", "✅", "🔥",
+    "In conclusion", "Furthermore", "Moreover", "Additionally,",
     "3-5x", "5x improvement", "cutting-edge", "state-of-the-art", "seamless integration",
     "production-grade", "best-in-class", "At its core", "at its core", "serves as", "stands as",
     "testament", "industry reports", "experts say", "some argue", "let's dive in", "let's explore",
@@ -589,8 +627,23 @@ Structure & Content Standards:
   > - **The Architecture**: [The concrete architecture pattern or code fix]
   > - **The Payoff**: [Concrete metric: e.g. 60 FPS, 45% RAM drop, sub-10ms P99, zero cloud API costs]
 - Visual Architecture: Include at least one clean, compilable ```mermaid diagram (flowchart TD/LR or sequenceDiagram) that clearly visualizes the data flow, state machine, or execution pipeline.
-- {chr(10).join('- ' + s for s in arch['structure'])}
-- Visual Callouts: Integrate at least one `> 💡 **Field Note**:` (architectural insight from the trenches) and `> ⚠️ **The Gotcha**:` (undocumented runtime quirk, thermal limit, memory leak, or edge case).
+- Interactive Engine Components (our blog engine natively renders these as rich widgets):
+  1. ```diff blocks for before/after patches (+ added lines in green, - removed lines in red). Use these for bugfixes and refactors.
+  2. ```benchmark blocks for latency and performance metrics. Format:
+     title: Benchmark Name
+     unit: ms (or FPS, MB, req/s)
+     device: Device Name
+     Option A: 120
+     Option B: 35
+  3. ```telemetry blocks for hardware specifications. Format:
+     Device: Device Name
+     Chipset: Processor/GPU
+     Engine: Runtime/Quantization
+     Thermal: Status/Temperature
+     Metric: Observed Metric
+  4. <details><summary>Label</summary>Raw logcat traces, CMake flags, or flamegraphs</details> for deep collapsible debug info.
+- Visual Callouts: Integrate at least one `> 💡 **Field Note**:` (architectural insight from the trenches) and `> ⚠️ **Production Hazard**:` (undocumented runtime quirk, thermal limit, memory leak, or edge case). When testing on physical devices, use `> 📱 **Hardware Lab**:`.
+- Real Hardware Grounding: Ground mobile and AI posts in real-world test devices: Motorola Edge 50 Pro (Snapdragon 7 Gen 3, Adreno 720) and Samsung Galaxy M34 (Exynos 1280), OlliteRT INT4 on Gemma-4-E2B-it (:8000), and Flutter 3.29+ Impeller Vulkan.
 - Compilable Code: Include clean, realistic code snippets (Kotlin, Dart, TypeScript, C++, Python, or AGSL) showing the 'Naive Approach' (what breaks in production) vs the 'Production-Hardened Pattern' with inline comments explaining the exact mechanics.
 - Decision Matrix / Benchmark Table: Include a clear Markdown comparison table with metrics (P99 latency, RAM footprint, battery impact, FPS, binary size).
 - Sentence-case headings. Short, descriptive, and punchy.
@@ -602,7 +655,7 @@ Rules:
 - Ensure the post is completely written from start to finish. Never stop mid-thought, mid-sentence, or mid-code-block.
 - Only H1 is #. Subsections use ## and ###.
 - Banned clichés: {banned}
-- No emojis in body text. No fake benchmarks. No invented stats."""
+- No fake benchmarks. No invented stats."""
 
     user = f"""Write the complete, highly engaging blog post now from the H1 title down to the practical takeaways.
 
@@ -610,7 +663,7 @@ Title: {topic['title']}
 Tag/category: {topic.get('tag', 'Mobile-Architecture')}
 Topic context: {topic.get('desc', '')}
 
-Remember: {arch['label']}, aggressive practitioner hook, Mermaid architecture diagram, naive vs hardened code snippets, Field Note & Gotcha callouts, concrete benchmark table, sentence-case headings, no banned clichés, and ensure the post is fully completed."""
+Remember: {arch['label']}, aggressive practitioner hook, Mermaid architecture diagram, naive vs hardened code/diff blocks, Field Note & Production Hazard callouts, concrete benchmark/telemetry blocks, sentence-case headings, no banned clichés, and ensure the post is fully completed."""
     return system, user
 
 # ======= VALIDATION & COMPLETION CHECK =======

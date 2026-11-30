@@ -8,7 +8,7 @@
     <link>https://govindtank.is-a.dev</link>
     <description>Architecture, mobile engineering, AI systems, and technical deep dives.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 10:06:50 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 14:32:09 GMT</lastBuildDate>
     <atom:link href="https://govindtank.is-a.dev/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title><![CDATA[Flutter 3.29 & Dart 3.7 Milestone: Impeller Vulkan Parity and Production WASM Benchmarks]]></title>
