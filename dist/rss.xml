@@ -8,8 +8,17 @@
     <link>https://govindtank.is-a.dev</link>
     <description>Architecture, mobile engineering, AI systems, and technical deep dives.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 15:13:51 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 02:32:15 GMT</lastBuildDate>
     <atom:link href="https://govindtank.is-a.dev/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title><![CDATA[Why Dart Background Isolates Silently Leak Memory: Root-Causing Memory Spikes in Long-Running Apps]]></title>
+      <link>https://govindtank.is-a.dev/blog/why-dart-background-isolates-silently-leak-memory-root-causing-memory-spikes-in-long-running-apps</link>
+      <guid isPermaLink="true">https://govindtank.is-a.dev/blog/why-dart-background-isolates-silently-leak-memory-root-causing-memory-spikes-in-long-running-apps</guid>
+      <pubDate>Mon, 30 Nov 2026 18:30:00 GMT</pubDate>
+      <description><![CDATA[Background isolates quietly bloat native heap via SendPort serialization and binary messenger leaks. Find the hidden retained references and stop OOM kills.
+]]></description>
+      <category>Flutter</category>
+    </item>
     <item>
       <title><![CDATA[Flutter 3.29 & Dart 3.7 Milestone: Impeller Vulkan Parity and Production WASM Benchmarks]]></title>
       <link>https://govindtank.is-a.dev/blog/flutter-329-dart-37-milestone-impeller-vulkan-parity-and-production-wasm-benchmarks</link>

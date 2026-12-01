@@ -2170,6 +2170,25 @@
         ],
         "url": "https://govindtank.github.io/blog/the-15-minute-thermal-wall-running-gemma-4-e2b-it-on-snapdragon-8-gen-3-vs-exynos"
       }
+    },
+    "why-dart-background-isolates-silently-leak-memory-root-causing-memory-spikes-in-long-running-apps": {
+      "title": "Why Dart Background Isolates Silently Leak Memory: Root-Causing Memory Spikes in Long-Running Apps",
+      "date": "December 01, 2026",
+      "tag": "Flutter",
+      "wordCount": 1848,
+      "status": "published",
+      "social": {
+        "short_title": "\ud83d\udc80 Why Dart Isolates Silently Leak Memory",
+        "description": "Your Flutter app isn't freeing that isolate memory. Stop native heap bloat from SendPort serialization and binary messenger leaks before OOM strikes.",
+        "tags": [
+          "#Flutter",
+          "#DartLang",
+          "#MobileDev",
+          "#Performance",
+          "#SoftwareEngineering"
+        ],
+        "url": "https://govindtank.github.io/blog/why-dart-background-isolates-silently-leak-memory-root-causing-memory-spikes-in-long-running-apps"
+      }
     }
   },
   "images": {
