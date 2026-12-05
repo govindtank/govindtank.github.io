@@ -2189,6 +2189,46 @@
         ],
         "url": "https://govindtank.github.io/blog/why-dart-background-isolates-silently-leak-memory-root-causing-memory-spikes-in-long-running-apps"
       }
+    },
+    "compass-bridging-agentic-reasoning-and-dexterous-policies-via-compiled-task-fields": {
+      "title": "COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields",
+      "date": "December 03, 2026",
+      "tag": "AI",
+      "wordCount": 2304,
+      "status": "published",
+      "social": {
+        "short_title": "COMPASS: Bridging Agentic Reasoning and Dexterous Policies...",
+        "description": "VLM agents reason but lack dexterity; dexterous policies act but lack semantics. COMPASS compiles tasks into differentiable fields, letting language guide precise manipulation...",
+        "tags": [
+          "#Tech",
+          "#SoftwareEngineering",
+          "#Programming",
+          "#Developers",
+          "#TechBlog",
+          "#Research"
+        ],
+        "url": "https://govindtank.github.io/blog/compass-bridging-agentic-reasoning-and-dexterous-policies-via-compiled-task-fields"
+      }
+    },
+    "agentic-geometric-perception": {
+      "title": "Agentic Geometric Perception",
+      "date": "December 05, 2026",
+      "tag": "AI",
+      "wordCount": 2140,
+      "status": "published",
+      "social": {
+        "short_title": "Agentic Geometric Perception",
+        "description": "Fixed pipelines fail on noisy, real-world geometry. Agentic perception dynamically composes tools, verifies intermediate 3D estimates, and adapts strategies\u2014turning brittle...",
+        "tags": [
+          "#Tech",
+          "#SoftwareEngineering",
+          "#Programming",
+          "#Developers",
+          "#TechBlog",
+          "#Research"
+        ],
+        "url": "https://govindtank.github.io/blog/agentic-geometric-perception"
+      }
     }
   },
   "images": {

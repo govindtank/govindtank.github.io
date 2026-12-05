@@ -8,8 +8,26 @@
     <link>https://govindtank.is-a.dev</link>
     <description>Architecture, mobile engineering, AI systems, and technical deep dives.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 02:32:15 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 02:41:42 GMT</lastBuildDate>
     <atom:link href="https://govindtank.is-a.dev/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title><![CDATA[Agentic Geometric Perception]]></title>
+      <link>https://govindtank.is-a.dev/blog/agentic-geometric-perception</link>
+      <guid isPermaLink="true">https://govindtank.is-a.dev/blog/agentic-geometric-perception</guid>
+      <pubDate>Fri, 04 Dec 2026 18:30:00 GMT</pubDate>
+      <description><![CDATA[Fixed pipelines fail on noisy, real-world geometry. Agentic perception dynamically composes tools, verifies intermediate 3D estimates, and adapts strategies—turning brittle reconstruction into robust spatial reasoning.
+]]></description>
+      <category>AI</category>
+    </item>
+    <item>
+      <title><![CDATA[COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields]]></title>
+      <link>https://govindtank.is-a.dev/blog/compass-bridging-agentic-reasoning-and-dexterous-policies-via-compiled-task-fields</link>
+      <guid isPermaLink="true">https://govindtank.is-a.dev/blog/compass-bridging-agentic-reasoning-and-dexterous-policies-via-compiled-task-fields</guid>
+      <pubDate>Wed, 02 Dec 2026 18:30:00 GMT</pubDate>
+      <description><![CDATA[VLM agents reason but lack dexterity; dexterous policies act but lack semantics. COMPASS compiles tasks into differentiable fields, letting language guide precise manipulation through clutter and ambiguity—closing the...
+]]></description>
+      <category>AI</category>
+    </item>
     <item>
       <title><![CDATA[Why Dart Background Isolates Silently Leak Memory: Root-Causing Memory Spikes in Long-Running Apps]]></title>
       <link>https://govindtank.is-a.dev/blog/why-dart-background-isolates-silently-leak-memory-root-causing-memory-spikes-in-long-running-apps</link>
