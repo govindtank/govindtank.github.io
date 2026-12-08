@@ -2230,6 +2230,26 @@
         ],
         "url": "https://govindtank.github.io/blog/agentic-geometric-perception"
       }
+    },
+    "knowing-where-is-not-enough-evaluating-multimodal-evidence-acquisition-in-search-agents": {
+      "title": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
+      "date": "December 08, 2026",
+      "tag": "AI",
+      "wordCount": 2104,
+      "status": "published",
+      "social": {
+        "short_title": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence...",
+        "description": ". Draft 1: Finding sources isn't enough\u2014agents must acquire usable evidence. End-to-end evals hide post-retrieval failures. InSite-Bench (802 tasks) isolates evidence...",
+        "tags": [
+          "#Tech",
+          "#SoftwareEngineering",
+          "#Programming",
+          "#Developers",
+          "#TechBlog",
+          "#Research"
+        ],
+        "url": "https://govindtank.github.io/blog/knowing-where-is-not-enough-evaluating-multimodal-evidence-acquisition-in-search-agents"
+      }
     }
   },
   "images": {
