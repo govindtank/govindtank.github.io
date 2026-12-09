@@ -8,8 +8,17 @@
     <link>https://govindtank.is-a.dev</link>
     <description>Architecture, mobile engineering, AI systems, and technical deep dives.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 02:45:31 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 02:33:19 GMT</lastBuildDate>
     <atom:link href="https://govindtank.is-a.dev/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title><![CDATA[SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents]]></title>
+      <link>https://govindtank.is-a.dev/blog/spatialpaw-delegating-spatial-reasoning-for-fast-lightweight-training-free-agents</link>
+      <guid isPermaLink="true">https://govindtank.is-a.dev/blog/spatialpaw-delegating-spatial-reasoning-for-fast-lightweight-training-free-agents</guid>
+      <pubDate>Tue, 08 Dec 2026 18:30:00 GMT</pubDate>
+      <description><![CDATA[: Draft 1: Multi-turn code agents lag on spatial tasks and break on lightweight VLMs. SpatialPaw delegates spatial reasoning to external tools for fast, training-free 3D/4D agents without the latency. Count: 158 chara...
+]]></description>
+      <category>AI</category>
+    </item>
     <item>
       <title><![CDATA[Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents]]></title>
       <link>https://govindtank.is-a.dev/blog/knowing-where-is-not-enough-evaluating-multimodal-evidence-acquisition-in-search-agents</link>

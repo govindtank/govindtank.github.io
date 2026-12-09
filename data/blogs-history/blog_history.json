@@ -2250,6 +2250,26 @@
         ],
         "url": "https://govindtank.github.io/blog/knowing-where-is-not-enough-evaluating-multimodal-evidence-acquisition-in-search-agents"
       }
+    },
+    "spatialpaw-delegating-spatial-reasoning-for-fast-lightweight-training-free-agents": {
+      "title": "SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents",
+      "date": "December 09, 2026",
+      "tag": "AI",
+      "wordCount": 816,
+      "status": "published",
+      "social": {
+        "short_title": "SpatialPaw: Delegating Spatial Reasoning for Fast,...",
+        "description": ": Draft 1: Multi-turn code agents lag on spatial tasks and break on lightweight VLMs. SpatialPaw delegates spatial reasoning to external tools for fast, training-free 3D/4D...",
+        "tags": [
+          "#Tech",
+          "#SoftwareEngineering",
+          "#Programming",
+          "#Developers",
+          "#TechBlog",
+          "#Research"
+        ],
+        "url": "https://govindtank.github.io/blog/spatialpaw-delegating-spatial-reasoning-for-fast-lightweight-training-free-agents"
+      }
     }
   },
   "images": {
