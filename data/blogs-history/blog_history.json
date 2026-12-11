@@ -2270,6 +2270,26 @@
         ],
         "url": "https://govindtank.github.io/blog/spatialpaw-delegating-spatial-reasoning-for-fast-lightweight-training-free-agents"
       }
+    },
+    "bench-the-weights-can-ai-agents-debug-neural-networks": {
+      "title": "Bench the Weights: Can AI Agents Debug Neural Networks?",
+      "date": "December 11, 2026",
+      "tag": "AI",
+      "wordCount": 1156,
+      "status": "published",
+      "social": {
+        "short_title": "Bench the Weights: Can AI Agents Debug Neural Networks?",
+        "description": "AI agents can now edit neural network weights directly\u2014no gradients required. We introduce **Bench the Weights**, a 42-problem benchmark testing if agents can debug models in...",
+        "tags": [
+          "#Tech",
+          "#SoftwareEngineering",
+          "#Programming",
+          "#Developers",
+          "#TechBlog",
+          "#Research"
+        ],
+        "url": "https://govindtank.github.io/blog/bench-the-weights-can-ai-agents-debug-neural-networks"
+      }
     }
   },
   "images": {

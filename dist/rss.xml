@@ -8,8 +8,17 @@
     <link>https://govindtank.is-a.dev</link>
     <description>Architecture, mobile engineering, AI systems, and technical deep dives.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 02:33:19 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 02:51:20 GMT</lastBuildDate>
     <atom:link href="https://govindtank.is-a.dev/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title><![CDATA[Bench the Weights: Can AI Agents Debug Neural Networks?]]></title>
+      <link>https://govindtank.is-a.dev/blog/bench-the-weights-can-ai-agents-debug-neural-networks</link>
+      <guid isPermaLink="true">https://govindtank.is-a.dev/blog/bench-the-weights-can-ai-agents-debug-neural-networks</guid>
+      <pubDate>Thu, 10 Dec 2026 18:30:00 GMT</pubDate>
+      <description><![CDATA[AI agents can now edit neural network weights directly—no gradients required. We introduce **Bench the Weights**, a 42-problem benchmark testing if agents can debug models in weight space, revealing whether LLMs truly...
+]]></description>
+      <category>AI</category>
+    </item>
     <item>
       <title><![CDATA[SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents]]></title>
       <link>https://govindtank.is-a.dev/blog/spatialpaw-delegating-spatial-reasoning-for-fast-lightweight-training-free-agents</link>
