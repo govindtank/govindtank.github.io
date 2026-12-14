@@ -8,8 +8,17 @@
     <link>https://govindtank.is-a.dev</link>
     <description>Architecture, mobile engineering, AI systems, and technical deep dives.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 02:51:20 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 02:39:23 GMT</lastBuildDate>
     <atom:link href="https://govindtank.is-a.dev/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title><![CDATA[MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search]]></title>
+      <link>https://govindtank.is-a.dev/blog/mi-mmsearch-multi-image-vision-centric-benchmark-for-multimodal-agentic-search</link>
+      <guid isPermaLink="true">https://govindtank.is-a.dev/blog/mi-mmsearch-multi-image-vision-centric-benchmark-for-multimodal-agentic-search</guid>
+      <pubDate>Sun, 13 Dec 2026 18:30:00 GMT</pubDate>
+      <description><![CDATA[Single-image benchmarks hide shallow multimodal reasoning in agentic search. MI-MMSearch introduces a multi-image vision-centric benchmark to expose gaps and unlock deeper visual reasoning.
+]]></description>
+      <category>AI</category>
+    </item>
     <item>
       <title><![CDATA[Bench the Weights: Can AI Agents Debug Neural Networks?]]></title>
       <link>https://govindtank.is-a.dev/blog/bench-the-weights-can-ai-agents-debug-neural-networks</link>

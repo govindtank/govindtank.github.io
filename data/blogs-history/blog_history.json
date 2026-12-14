@@ -2290,6 +2290,26 @@
         ],
         "url": "https://govindtank.github.io/blog/bench-the-weights-can-ai-agents-debug-neural-networks"
       }
+    },
+    "mi-mmsearch-multi-image-vision-centric-benchmark-for-multimodal-agentic-search": {
+      "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+      "date": "December 14, 2026",
+      "tag": "AI",
+      "wordCount": 1548,
+      "status": "published",
+      "social": {
+        "short_title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for...",
+        "description": "Single-image benchmarks hide shallow multimodal reasoning in agentic search. MI-MMSearch introduces a multi-image vision-centric benchmark to expose gaps and unlock deeper...",
+        "tags": [
+          "#Tech",
+          "#SoftwareEngineering",
+          "#Programming",
+          "#Developers",
+          "#TechBlog",
+          "#Research"
+        ],
+        "url": "https://govindtank.github.io/blog/mi-mmsearch-multi-image-vision-centric-benchmark-for-multimodal-agentic-search"
+      }
     }
   },
   "images": {
