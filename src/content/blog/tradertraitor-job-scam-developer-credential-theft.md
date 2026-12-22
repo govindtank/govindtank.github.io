@@ -123,6 +123,7 @@ If I were evaluating take-home assignments or hiring developers:
 ## Safe-tips checklist: what developers and companies should do
 
 **For individual developers:**
+
 - [ ] Never run `npm install`, `cargo build`, `pip install`, or equivalent from an untrusted repository on your main machine
 - [ ] Use containers or VMs for evaluating take-home code
 - [ ] Inspect `package.json` / `Cargo.toml` / `setup.py` for install-time hooks before running them
@@ -133,6 +134,7 @@ If I were evaluating take-home assignments or hiring developers:
 - [ ] Rotate SSH keys and cloud credentials after any suspicious job-application interaction
 
 **For companies hiring developers:**
+
 - [ ] Host take-home tests on a known company domain, not a recruiter's personal GitHub
 - [ ] Sandbox code execution for candidate submissions
 - [ ] Verify that recruiter outreach comes from official company email domains
@@ -141,6 +143,7 @@ If I were evaluating take-home assignments or hiring developers:
 - [ ] Have an incident response plan for compromised developer workstations
 
 **For security teams:**
+
 - [ ] Monitor egress traffic from developer workstations to unknown C2 domains
 - [ ] Alert on new SSH keys added to GitHub/GitLab accounts from unusual locations
 - [ ] Track failed login attempts followed by successful ones (credential stuffing after theft)

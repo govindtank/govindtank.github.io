@@ -89,8 +89,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: ./deploy.sh   # $GITHUB_TOKEN exported, broad repo scope
-      - run: ./upload-backup.sh   # no secret scanning, no approval gate
+      - run: ./deploy.sh # $GITHUB_TOKEN exported, broad repo scope
+      - run: ./upload-backup.sh # no secret scanning, no approval gate
 ```
 
 ```diff
@@ -143,6 +143,7 @@ If I were operating a CI/CD pipeline that touches customer data:
 Before the next supply-chain theft hits your stack, apply this checklist:
 
 **For engineering teams:**
+
 - [ ] Audit every GitHub personal access token and OAuth token; rotate any token that touched a compromised or exposed service.
 - [ ] Use fine-grained PATs with the minimum repository scope; never use a personal token for organization-level CI.
 - [ ] Require CODEOWNERS review on all `.github/workflows/` changes; block workflow edits from untrusted forks.
@@ -152,12 +153,14 @@ Before the next supply-chain theft hits your stack, apply this checklist:
 - [ ] Review and rotate tokens after any third-party service incident, even if your repo was not directly named.
 
 **For companies holding customer data:**
+
 - [ ] Restrict backup access to named service accounts with time-bound credentials; alert on bulk backup downloads.
 - [ ] Maintain an incident-response runbook: identify the token, revoke it, audit workflows, notify affected customers.
 - [ ] Run a bug bounty and monitor for leaked tokens on paste sites and code repositories.
 - [ ] Assume a developer workstation can be compromised; protect production secrets at the pipeline layer, not the endpoint layer.
 
 **For individual developers:**
+
 - [ ] Do not store GitHub tokens in plain text, browser extensions, or unencrypted notes.
 - [ ] Rotate personal access tokens quarterly and immediately after any suspected compromise.
 - [ ] Review workflow files before merging pull requests that touch `.github/workflows/`.
