@@ -71,7 +71,7 @@ sequenceDiagram
     T->>A: Internal credentials exposed
     A->>G: Use stolen Redis engineer GitHub token (14 Dec)
     G->>W: Inject malicious workflows into internal + public repos
-    W->>R: Run workflows; extract build secrets and repo secrets
+    W->>R: Run workflows to extract build secrets and repo secrets
     R->>A: Exfiltrate credentials and secrets
     A->>C: Access 8.4 MB of customer DB backups (26 databases)
 ```
