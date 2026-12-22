@@ -3,7 +3,7 @@
   "totalCreated": 96,
   "lastTopic": "Validating Mobile Numbers the Right Way: Introducing country_mobile_validator",
   "todayCount": 49,
-  "lastGenerated": "2026-08-06T00:00:00Z",
+  "lastGenerated": "2026-12-22T10:09:29Z",
   "blogs": {
     "validating-mobile-numbers-right-way-country-mobile-validator": {
       "title": "Validating Mobile Numbers the Right Way: Introducing country_mobile_validator",
@@ -2310,6 +2310,14 @@
         ],
         "url": "https://govindtank.github.io/blog/mi-mmsearch-multi-image-vision-centric-benchmark-for-multimodal-agentic-search"
       }
+    },
+    "redis-github-token-ci-workflow-theft-developer-checklist": {
+      "title": "How Stolen GitHub Tokens and Malicious CI Workflows Stole Redis Customer Backups \u2014 And the Developer Checklist That Stops the Next One",
+      "slug": "redis-github-token-ci-workflow-theft-developer-checklist",
+      "date": "December 22, 2026",
+      "tag": "Security",
+      "wordCount": 1708,
+      "status": "published"
     }
   },
   "images": {
