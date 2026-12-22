@@ -3,7 +3,7 @@
   "totalCreated": 96,
   "lastTopic": "Validating Mobile Numbers the Right Way: Introducing country_mobile_validator",
   "todayCount": 49,
-  "lastGenerated": "2026-12-22T09:58:03Z",
+  "lastGenerated": "2026-08-06T00:00:00Z",
   "blogs": {
     "validating-mobile-numbers-right-way-country-mobile-validator": {
       "title": "Validating Mobile Numbers the Right Way: Introducing country_mobile_validator",
@@ -2310,14 +2310,6 @@
         ],
         "url": "https://govindtank.github.io/blog/mi-mmsearch-multi-image-vision-centric-benchmark-for-multimodal-agentic-search"
       }
-    },
-    "the-1-4-billion-bybit-heist-lazarus-multisig-developer-checklist": {
-      "title": "The $1.4 Billion Bybit Heist: How Lazarus Broke a Multisig and the Developer Checklist to Survive the Next One",
-      "slug": "the-1-4-billion-bybit-heist-lazarus-multisig-developer-checklist",
-      "date": "December 22, 2026",
-      "tag": "Security",
-      "wordCount": 1691,
-      "status": "published"
     }
   },
   "images": {
