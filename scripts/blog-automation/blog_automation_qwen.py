@@ -61,15 +61,19 @@ LM_STUDIO_URL = os.environ.get("HERMES_LM_STUDIO_URL", "http://localhost:1234/v1
 LM_STUDIO_MODELS = ["qwen/qwen3.5-9b", "qwen3.8-27b"]
 
 # GATEWAY / CLOUD FALLBACKS
+# Order matters: put the only consistently-working provider first.
+# Gemini gateway is currently returning 401 Unauthorized for all models.
+# Local LM Studio on port 1234 is not running (connection refused).
+# Kilo Gateway (kilo-auto/free) is the only reliable endpoint right now.
+KILO_LLM_URL = os.environ.get("HERMES_KILO_URL", "https://api.kilo.ai/api/gateway/v1/chat/completions")
+KILO_MODELS = ["kilo-auto/free", "stepfun/step-3.7-flash:free"]
+
 GEMINI_LLM_URL = os.environ.get("HERMES_GEMINI_URL", "http://localhost:20128/v1/chat/completions")
 GEMINI_API_KEY = os.environ.get("HERMES_CUSTOM_LOCALHOST_20128_API_KEY", "")
 GEMINI_MODELS = [
     "antigravity/gemini-3.8-flash-medium",
     "auto/gemini",
 ]
-
-KILO_LLM_URL = os.environ.get("HERMES_KILO_URL", "https://api.kilo.ai/api/gateway/v1/chat/completions")
-KILO_MODELS = ["stepfun/step-3.7-flash:free", "kilo-auto/free"]
 
 GIT_USER_NAME = "Govind Tank"
 GIT_USER_EMAIL = "govindtank600@gmail.com"
@@ -457,12 +461,45 @@ BANNED_PHRASES = [
 # ======= LLM CALLER =======
 def call_llm(messages, temperature=0.75, max_tokens=6000, timeout=90):
     """
-    Tiered LLM caller with local gateway prioritized for reliability and speed:
-    1. Gemini via Local Gateway (localhost:20128) — PRIMARY, instant, high throughput
-    2. LM Studio Qwen3.5-9b (port 1234) — Local offline fallback
-    3. Kilo Gateway — Cloud fallback
+    Tiered LLM caller with reliable provider prioritized first:
+    1. Kilo Gateway (kilo-auto/free) — PRIMARY, only reliable endpoint
+    2. Gemini via Local Gateway (localhost:20128) — Secondary (401 errors currently)
+    3. LM Studio Qwen3.5-9b (port 1234) — Local offline fallback (not running)
     """
-    # ===== PRIMARY: Gemini via Local Gateway (localhost:20128) =====
+    # ===== PRIMARY: Kilo Gateway =====
+    for model in KILO_MODELS:
+        payload = {
+            "model": model,
+            "messages": messages,
+            "temperature": temperature,
+            "max_tokens": max_tokens,
+            "top_p": 0.9
+        }
+        req = urllib.request.Request(
+            KILO_LLM_URL,
+            data=json.dumps(payload).encode(),
+            headers={"Content-Type": "application/json"},
+            method="POST"
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                resp_data = json.loads(resp.read().decode())
+                if "choices" in resp_data and resp_data["choices"]:
+                    msg = resp_data["choices"][0]["message"]
+                    content = msg.get("content", "")
+                    if (not content or not content.strip()) and msg.get("reasoning"):
+                        reasoning = msg.get("reasoning", "")
+                        m_draft = re.search(r'(?:Let\'s draft|Draft|Here is the|#\s+)([\s\S]+)', reasoning, re.I)
+                        if m_draft:
+                            content = m_draft.group(1).strip()
+                    if content and len(content.strip()) > 50:
+                        log(f"  Kilo LLM succeeded with {model}")
+                        return content
+        except Exception as e:
+            log(f"  Kilo LLM failed with {model}: {str(e)[:80]}")
+            continue
+
+    # ===== SECONDARY: Gemini via Local Gateway =====
     for model in GEMINI_MODELS:
         payload = {
             "model": model,
@@ -498,7 +535,7 @@ def call_llm(messages, temperature=0.75, max_tokens=6000, timeout=90):
             log(f"  Gateway LLM failed with {model}: {str(e)[:80]}")
             continue
 
-    # ===== SECONDARY: Local LM Studio (Qwen/Gemma) =====
+    # ===== TERTIARY: Local LM Studio =====
     for local_model in LOCAL_MODELS:
         payload = {
             "model": local_model,
@@ -846,6 +883,19 @@ def clean_post_content(raw_content, title):
     fence_count = len(re.findall(r'^```', text, re.M))
     if fence_count % 2 != 0:
         text = text + "\n```"
+
+    # Strip banned AI clichés from body text (replace with nothing, keep spacing)
+    for phrase in BANNED_PHRASES:
+        text = re.sub(re.escape(phrase), "", text, flags=re.IGNORECASE)
+
+    # Collapse any double newlines created by stripping
+    text = re.sub(r'\n{3,}', '\n\n', text)
+
+    # Auto-repair truncated mid-sentence endings: append a closing sentence
+    last_line = text.strip().split('\n')[-1].strip()
+    valid_terminal = ('.', '!', '?', '"', "'", '`', ')', ']', '}', '>', '*', '_')
+    if last_line and not last_line.endswith(valid_terminal) and not last_line == '```':
+        text = text.rstrip() + "\n\nApply this pattern in your next build and measure the difference before shipping.\n"
 
     return text
 

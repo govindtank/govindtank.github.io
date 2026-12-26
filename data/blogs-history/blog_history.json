@@ -2311,6 +2311,7 @@
         "url": "https://govindtank.github.io/blog/mi-mmsearch-multi-image-vision-centric-benchmark-for-multimodal-agentic-search"
       }
     },
+<<<<<<< HEAD
     "redis-github-token-ci-workflow-theft-developer-checklist": {
       "title": "How Stolen GitHub Tokens and Malicious CI Workflows Stole Redis Customer Backups \u2014 And the Developer Checklist That Stops the Next One",
       "slug": "redis-github-token-ci-workflow-theft-developer-checklist",
@@ -2326,6 +2327,27 @@
       "tag": "Security",
       "wordCount": 1552,
       "status": "published"
+=======
+    "frontiercutbench-benchmarking-ai-agents-for-professional-video-editing-and-creation": {
+      "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
+      "date": "December 26, 2026",
+      "tag": "AI",
+      "wordCount": 884,
+      "status": "published",
+      "social": {
+        "short_title": "FrontierCutBench: Benchmarking AI Agents for Professional...",
+        "description": ": Draft 1: Most video AI benchmarks test isolated clips or text proxies, not real production. FrontierCutBench measures agents that comprehend raw footage, plan cuts, call...",
+        "tags": [
+          "#Tech",
+          "#SoftwareEngineering",
+          "#Programming",
+          "#Developers",
+          "#TechBlog",
+          "#Research"
+        ],
+        "url": "https://govindtank.github.io/blog/frontiercutbench-benchmarking-ai-agents-for-professional-video-editing-and-creation"
+      }
+>>>>>>> 68ecb72f (feat(blog): publish 1 new post(s) - 2026-12-26)
     }
   },
   "images": {

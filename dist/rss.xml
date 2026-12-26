@@ -8,8 +8,17 @@
     <link>https://govindtank.is-a.dev</link>
     <description>Architecture, mobile engineering, AI systems, and technical deep dives.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 02:39:23 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 03:26:09 GMT</lastBuildDate>
     <atom:link href="https://govindtank.is-a.dev/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title><![CDATA[FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation]]></title>
+      <link>https://govindtank.is-a.dev/blog/frontiercutbench-benchmarking-ai-agents-for-professional-video-editing-and-creation</link>
+      <guid isPermaLink="true">https://govindtank.is-a.dev/blog/frontiercutbench-benchmarking-ai-agents-for-professional-video-editing-and-creation</guid>
+      <pubDate>Fri, 25 Dec 2026 18:30:00 GMT</pubDate>
+      <description><![CDATA[: Draft 1: Most video AI benchmarks test isolated clips or text proxies, not real production. FrontierCutBench measures agents that comprehend raw footage, plan cuts, call tools, and render finished videos end-to-end....
+]]></description>
+      <category>AI</category>
+    </item>
     <item>
       <title><![CDATA[MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search]]></title>
       <link>https://govindtank.is-a.dev/blog/mi-mmsearch-multi-image-vision-centric-benchmark-for-multimodal-agentic-search</link>
