@@ -8,8 +8,17 @@
     <link>https://govindtank.is-a.dev</link>
     <description>Architecture, mobile engineering, AI systems, and technical deep dives.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 03:26:09 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 02:33:05 GMT</lastBuildDate>
     <atom:link href="https://govindtank.is-a.dev/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title><![CDATA[FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation]]></title>
+      <link>https://govindtank.is-a.dev/blog/farm-cost-effective-compiler-bug-detection-via-agentic-reasoning-and-cpu-co-allocation</link>
+      <guid isPermaLink="true">https://govindtank.is-a.dev/blog/farm-cost-effective-compiler-bug-detection-via-agentic-reasoning-and-cpu-co-allocation</guid>
+      <pubDate>Sat, 26 Dec 2026 18:30:00 GMT</pubDate>
+      <description><![CDATA[something: "LLM agents find compiler miscompilations (e.g., -O0 vs -O3 divergences in UB-free C), but scaling them hits a throughput paradox. FARM co-allocates CPUs to cut token costs and boost candidate volume 3.6x."...
+]]></description>
+      <category>AI</category>
+    </item>
     <item>
       <title><![CDATA[FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation]]></title>
       <link>https://govindtank.is-a.dev/blog/frontiercutbench-benchmarking-ai-agents-for-professional-video-editing-and-creation</link>
@@ -18,6 +27,31 @@
       <description><![CDATA[: Draft 1: Most video AI benchmarks test isolated clips or text proxies, not real production. FrontierCutBench measures agents that comprehend raw footage, plan cuts, call tools, and render finished videos end-to-end....
 ]]></description>
       <category>AI</category>
+    </item>
+    <item>
+      <title><![CDATA[MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses]]></title>
+      <link>https://govindtank.is-a.dev/blog/multiverse-a-trustworthy-tool-use-benchmark-for-real-world-task-delegation-under-harnesses</link>
+      <guid isPermaLink="true">https://govindtank.is-a.dev/blog/multiverse-a-trustworthy-tool-use-benchmark-for-real-world-task-delegation-under-harnesses</guid>
+      <pubDate>Fri, 25 Dec 2026 18:30:00 GMT</pubDate>
+      <description><![CDATA[: Problem: Agents fail when real-world tasks are incomplete, constrained, or require clarification across multi-service tool chains. Payoff: MultiVerse is a trustworthy benchmark that measures delegation under harness...
+]]></description>
+      <category>AI</category>
+    </item>
+    <item>
+      <title><![CDATA[How Stole n GitHub Tokens and Malicious CI Workflows Stole Redis Customer Backups — And the Developer Checklist That Stops the Next One]]></title>
+      <link>https://govindtank.is-a.dev/blog/redis-github-token-ci-workflow-theft-developer-checklist</link>
+      <guid isPermaLink="true">https://govindtank.is-a.dev/blog/redis-github-token-ci-workflow-theft-developer-checklist</guid>
+      <pubDate>Mon, 21 Dec 2026 18:30:00 GMT</pubDate>
+      <description><![CDATA[Redis disclosed a supply-chain compromise in which attackers used a stolen GitHub token from a Redis engineer to inject malicious workflows into internal and public repositories, exfiltrating build secrets and 8.4 MB of customer database backups from 26 databases. This postmortem covers the attack timeline, the on-the-record impact, and the concrete safe-tips checklist every engineering team should apply before the next CI/CD theft.]]></description>
+      <category>Security</category>
+    </item>
+    <item>
+      <title><![CDATA[Fake Recruitment, Real Theft: Inside the TraderTraitor Job Scam Targeting Developer Teams]]></title>
+      <link>https://govindtank.is-a.dev/blog/tradertraitor-job-scam-developer-credential-theft</link>
+      <guid isPermaLink="true">https://govindtank.is-a.dev/blog/tradertraitor-job-scam-developer-credential-theft</guid>
+      <pubDate>Mon, 21 Dec 2026 18:30:00 GMT</pubDate>
+      <description><![CDATA[North Korea's TraderTraitor group is running a convincing fake-recruitment campaign: attackers pose as recruiters, send developers a "programming test" repository with a hidden payload, and steal SSH keys, browser credentials, and crypto wallet access. This postmortem covers the attack flow, verified impact, and a safe-tips checklist for developers and hiring teams.]]></description>
+      <category>Security</category>
     </item>
     <item>
       <title><![CDATA[MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search]]></title>

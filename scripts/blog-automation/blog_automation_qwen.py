@@ -1083,15 +1083,21 @@ def commit_and_push(commit_msg, paths=None):
     try:
         subprocess.run(["git", "config", "user.name", GIT_USER_NAME], cwd=PROJECT_ROOT, check=True, capture_output=True)
         subprocess.run(["git", "config", "user.email", GIT_USER_EMAIL], cwd=PROJECT_ROOT, check=True, capture_output=True)
-        
+
+        # Stash any local changes (new blog post, etc.) before pulling remote
+        subprocess.run(["git", "stash"], cwd=PROJECT_ROOT, capture_output=True)
+
         pr = subprocess.run(["git", "pull", "--rebase", "origin", "main"], cwd=PROJECT_ROOT, capture_output=True, timeout=120)
         if pr.returncode != 0:
             log(f"  pull --rebase notice: {pr.stderr.decode()[:200]}")
 
+        # Restore stashed changes (new blog post)
+        subprocess.run(["git", "stash", "pop"], cwd=PROJECT_ROOT, capture_output=True)
+
         if paths:
             subprocess.run(["git", "add", "--force", "--"] + paths, cwd=PROJECT_ROOT, check=True, capture_output=True)
         subprocess.run(["git", "add", "-A"], cwd=PROJECT_ROOT, check=True, capture_output=True)
-        
+
         diff_check = subprocess.run(["git", "diff", "--staged", "--quiet"], cwd=PROJECT_ROOT)
         if diff_check.returncode == 0:
             log("Nothing staged to commit.")
