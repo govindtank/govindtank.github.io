@@ -8,8 +8,17 @@
     <link>https://govindtank.is-a.dev</link>
     <description>Architecture, mobile engineering, AI systems, and technical deep dives.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 02:33:05 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 02:31:56 GMT</lastBuildDate>
     <atom:link href="https://govindtank.is-a.dev/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title><![CDATA[Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?]]></title>
+      <link>https://govindtank.is-a.dev/blog/mini-frontier-lab-can-agents-automate-ai-research-and-train-language-models-from-scratch</link>
+      <guid isPermaLink="true">https://govindtank.is-a.dev/blog/mini-frontier-lab-can-agents-automate-ai-research-and-train-language-models-from-scratch</guid>
+      <pubDate>Sun, 27 Dec 2026 18:30:00 GMT</pubDate>
+      <description><![CDATA[Most RSI benchmarks use small models and limited GPUs, so they miss real progress. Mini-Frontier-Lab tests whether agents can automate AI research and train language models from scratch.
+]]></description>
+      <category>AI</category>
+    </item>
     <item>
       <title><![CDATA[FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation]]></title>
       <link>https://govindtank.is-a.dev/blog/farm-cost-effective-compiler-bug-detection-via-agentic-reasoning-and-cpu-co-allocation</link>

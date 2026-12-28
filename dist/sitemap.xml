@@ -9,6 +9,11 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://govindtank.is-a.dev/blog/mini-frontier-lab-can-agents-automate-ai-research-and-train-language-models-from-scratch</loc>
+    <lastmod>2026-12-27T18:30:00.000Z</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://govindtank.is-a.dev/blog/farm-cost-effective-compiler-bug-detection-via-agentic-reasoning-and-cpu-co-allocation</loc>
     <lastmod>2026-12-26T18:30:00.000Z</lastmod>
     <priority>0.7</priority>

@@ -1,14 +1,14 @@
 {
   "blogs": {
-    "farm-cost-effective-compiler-bug-detection-via-agentic-reasoning-and-cpu-co-allocation": {
-      "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
-      "date": "December 27, 2026",
+    "mini-frontier-lab-can-agents-automate-ai-research-and-train-language-models-from-scratch": {
+      "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+      "date": "December 28, 2026",
       "tag": "AI",
-      "wordCount": 2683,
+      "wordCount": 1437,
       "status": "published",
       "social": {
-        "short_title": "FARM: Cost-Effective Compiler Bug Detection via Agentic...",
-        "description": "something: \"LLM agents find compiler miscompilations (e.g., -O0 vs -O3 divergences in UB-free C), but scaling them hits a throughput paradox. FARM co-allocates CPUs to cut...",
+        "short_title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train...",
+        "description": "Most RSI benchmarks use small models and limited GPUs, so they miss real progress. Mini-Frontier-Lab tests whether agents can automate AI research and train language models...",
         "tags": [
           "#Tech",
           "#SoftwareEngineering",
@@ -17,7 +17,7 @@
           "#TechBlog",
           "#Research"
         ],
-        "url": "https://govindtank.github.io/blog/farm-cost-effective-compiler-bug-detection-via-agentic-reasoning-and-cpu-co-allocation"
+        "url": "https://govindtank.github.io/blog/mini-frontier-lab-can-agents-automate-ai-research-and-train-language-models-from-scratch"
       }
     }
   }
