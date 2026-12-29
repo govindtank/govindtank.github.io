@@ -1,14 +1,14 @@
 {
   "blogs": {
-    "mini-frontier-lab-can-agents-automate-ai-research-and-train-language-models-from-scratch": {
-      "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
-      "date": "December 28, 2026",
+    "the-verification-stopping-asymmetry-in-long-horizon-coding-agents-a-longitudinal-single-practitioner-multi-agent-field-study-and-controlled-multi-repository-agent-ablation": {
+      "title": "The Verification-Stopping Asymmetry in Long-Horizon Coding Agents: A Longitudinal Single-Practitioner Multi-Agent Field Study and Controlled Multi-Repository Agent Ablation",
+      "date": "December 29, 2026",
       "tag": "AI",
-      "wordCount": 1437,
+      "wordCount": 1429,
       "status": "published",
       "social": {
-        "short_title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train...",
-        "description": "Most RSI benchmarks use small models and limited GPUs, so they miss real progress. Mini-Frontier-Lab tests whether agents can automate AI research and train language models...",
+        "short_title": "The Verification-Stopping Asymmetry in Long-Horizon Coding...",
+        "description": "Coding agents ace single issues but drift in maintenance. We analyze 15 months of traces and 210 controlled runs to reveal the verification-stopping asymmetry behind it\u2014and how...",
         "tags": [
           "#Tech",
           "#SoftwareEngineering",
@@ -17,7 +17,7 @@
           "#TechBlog",
           "#Research"
         ],
-        "url": "https://govindtank.github.io/blog/mini-frontier-lab-can-agents-automate-ai-research-and-train-language-models-from-scratch"
+        "url": "https://govindtank.github.io/blog/the-verification-stopping-asymmetry-in-long-horizon-coding-agents-a-longitudinal-single-practitioner-multi-agent-field-study-and-controlled-multi-repository-agent-ablation"
       }
     }
   }
