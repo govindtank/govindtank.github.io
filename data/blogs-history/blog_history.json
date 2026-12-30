@@ -1,14 +1,14 @@
 {
   "blogs": {
-    "the-verification-stopping-asymmetry-in-long-horizon-coding-agents-a-longitudinal-single-practitioner-multi-agent-field-study-and-controlled-multi-repository-agent-ablation": {
-      "title": "The Verification-Stopping Asymmetry in Long-Horizon Coding Agents: A Longitudinal Single-Practitioner Multi-Agent Field Study and Controlled Multi-Repository Agent Ablation",
-      "date": "December 29, 2026",
+    "skill2env-reinforcing-agents-with-collective-skills": {
+      "title": "Skill2Env: Reinforcing Agents with Collective Skills",
+      "date": "December 30, 2026",
       "tag": "AI",
-      "wordCount": 1429,
+      "wordCount": 1172,
       "status": "published",
       "social": {
-        "short_title": "The Verification-Stopping Asymmetry in Long-Horizon Coding...",
-        "description": "Coding agents ace single issues but drift in maintenance. We analyze 15 months of traces and 210 controlled runs to reveal the verification-stopping asymmetry behind it\u2014and how...",
+        "short_title": "Skill2Env: Reinforcing Agents with Collective Skills",
+        "description": ". Problem: Agentic RL lacks scalable, human-aligned supervision from collective skills/values. Payoff: Skill2Env provides a data recipe using public agent skills to align...",
         "tags": [
           "#Tech",
           "#SoftwareEngineering",
@@ -17,7 +17,7 @@
           "#TechBlog",
           "#Research"
         ],
-        "url": "https://govindtank.github.io/blog/the-verification-stopping-asymmetry-in-long-horizon-coding-agents-a-longitudinal-single-practitioner-multi-agent-field-study-and-controlled-multi-repository-agent-ablation"
+        "url": "https://govindtank.github.io/blog/skill2env-reinforcing-agents-with-collective-skills"
       }
     }
   }
