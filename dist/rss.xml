@@ -8,8 +8,17 @@
     <link>https://govindtank.is-a.dev</link>
     <description>Architecture, mobile engineering, AI systems, and technical deep dives.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 02:33:15 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 02:31:56 GMT</lastBuildDate>
     <atom:link href="https://govindtank.is-a.dev/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title><![CDATA[AAC-BENCH: Benchmarking Audio as Context for Proactive Voice Agents]]></title>
+      <link>https://govindtank.is-a.dev/blog/aac-bench-benchmarking-audio-as-context-for-proactive-voice-agents</link>
+      <guid isPermaLink="true">https://govindtank.is-a.dev/blog/aac-bench-benchmarking-audio-as-context-for-proactive-voice-agents</guid>
+      <pubDate>Wed, 30 Dec 2026 18:30:00 GMT</pubDate>
+      <description><![CDATA[: Problem: Voice agents hear audio but ignore environmental context. Payoff: AAC-BENCH measures proactive audio context for smarter agents. Draft 1: Voice agents transcribe audio but miss environmental context. AAC-BE...
+]]></description>
+      <category>AI</category>
+    </item>
     <item>
       <title><![CDATA[Skill2Env: Reinforcing Agents with Collective Skills]]></title>
       <link>https://govindtank.is-a.dev/blog/skill2env-reinforcing-agents-with-collective-skills</link>

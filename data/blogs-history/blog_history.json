@@ -1,14 +1,14 @@
 {
   "blogs": {
-    "skill2env-reinforcing-agents-with-collective-skills": {
-      "title": "Skill2Env: Reinforcing Agents with Collective Skills",
-      "date": "December 30, 2026",
+    "aac-bench-benchmarking-audio-as-context-for-proactive-voice-agents": {
+      "title": "AAC-BENCH: Benchmarking Audio as Context for Proactive Voice Agents",
+      "date": "December 31, 2026",
       "tag": "AI",
-      "wordCount": 1172,
+      "wordCount": 1446,
       "status": "published",
       "social": {
-        "short_title": "Skill2Env: Reinforcing Agents with Collective Skills",
-        "description": ". Problem: Agentic RL lacks scalable, human-aligned supervision from collective skills/values. Payoff: Skill2Env provides a data recipe using public agent skills to align...",
+        "short_title": "AAC-BENCH: Benchmarking Audio as Context for Proactive Voice...",
+        "description": ": Problem: Voice agents hear audio but ignore environmental context. Payoff: AAC-BENCH measures proactive audio context for smarter agents. Draft 1: Voice agents transcribe...",
         "tags": [
           "#Tech",
           "#SoftwareEngineering",
@@ -17,7 +17,7 @@
           "#TechBlog",
           "#Research"
         ],
-        "url": "https://govindtank.github.io/blog/skill2env-reinforcing-agents-with-collective-skills"
+        "url": "https://govindtank.github.io/blog/aac-bench-benchmarking-audio-as-context-for-proactive-voice-agents"
       }
     }
   }
