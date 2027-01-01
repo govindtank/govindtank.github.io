@@ -8,8 +8,17 @@
     <link>https://govindtank.is-a.dev</link>
     <description>Architecture, mobile engineering, AI systems, and technical deep dives.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 02:31:56 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 02:31:58 GMT</lastBuildDate>
     <atom:link href="https://govindtank.is-a.dev/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title><![CDATA[Grounding Video Understanding in 4D Motion Evidence]]></title>
+      <link>https://govindtank.is-a.dev/blog/grounding-video-understanding-in-4d-motion-evidence</link>
+      <guid isPermaLink="true">https://govindtank.is-a.dev/blog/grounding-video-understanding-in-4d-motion-evidence</guid>
+      <pubDate>Thu, 31 Dec 2026 18:30:00 GMT</pubDate>
+      <description><![CDATA[VLMs still miss motion: they can't track how scenes change or link dynamics to questions. Grounding video in 4D motion evidence makes answers physically consistent.
+]]></description>
+      <category>AI</category>
+    </item>
     <item>
       <title><![CDATA[AAC-BENCH: Benchmarking Audio as Context for Proactive Voice Agents]]></title>
       <link>https://govindtank.is-a.dev/blog/aac-bench-benchmarking-audio-as-context-for-proactive-voice-agents</link>

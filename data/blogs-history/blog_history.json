@@ -1,14 +1,14 @@
 {
   "blogs": {
-    "aac-bench-benchmarking-audio-as-context-for-proactive-voice-agents": {
-      "title": "AAC-BENCH: Benchmarking Audio as Context for Proactive Voice Agents",
-      "date": "December 31, 2026",
+    "grounding-video-understanding-in-4d-motion-evidence": {
+      "title": "Grounding Video Understanding in 4D Motion Evidence",
+      "date": "January 01, 2027",
       "tag": "AI",
-      "wordCount": 1446,
+      "wordCount": 3611,
       "status": "published",
       "social": {
-        "short_title": "AAC-BENCH: Benchmarking Audio as Context for Proactive Voice...",
-        "description": ": Problem: Voice agents hear audio but ignore environmental context. Payoff: AAC-BENCH measures proactive audio context for smarter agents. Draft 1: Voice agents transcribe...",
+        "short_title": "Grounding Video Understanding in 4D Motion Evidence",
+        "description": "VLMs still miss motion: they can't track how scenes change or link dynamics to questions. Grounding video in 4D motion evidence makes answers physically consistent.",
         "tags": [
           "#Tech",
           "#SoftwareEngineering",
@@ -17,7 +17,7 @@
           "#TechBlog",
           "#Research"
         ],
-        "url": "https://govindtank.github.io/blog/aac-bench-benchmarking-audio-as-context-for-proactive-voice-agents"
+        "url": "https://govindtank.github.io/blog/grounding-video-understanding-in-4d-motion-evidence"
       }
     }
   }
