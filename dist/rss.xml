@@ -8,8 +8,17 @@
     <link>https://govindtank.is-a.dev</link>
     <description>Architecture, mobile engineering, AI systems, and technical deep dives.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 02:31:58 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 02:32:02 GMT</lastBuildDate>
     <atom:link href="https://govindtank.is-a.dev/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title><![CDATA[Generalization Under Imperfect Geometry: An Empirical Study of LLM-Based Robot Coding Agents]]></title>
+      <link>https://govindtank.is-a.dev/blog/generalization-under-imperfect-geometry-an-empirical-study-of-llm-based-robot-coding-agents</link>
+      <guid isPermaLink="true">https://govindtank.is-a.dev/blog/generalization-under-imperfect-geometry-an-empirical-study-of-llm-based-robot-coding-agents</guid>
+      <pubDate>Fri, 01 Jan 2027 18:30:00 GMT</pubDate>
+      <description><![CDATA[options. Option: "RUAs score high on benchmarks, but grasp points from imperfect geometry break real-world manipulation. This study tests whether LLM-based robot coding agents generalize despite flawed geometry." Coun...
+]]></description>
+      <category>AI</category>
+    </item>
     <item>
       <title><![CDATA[Grounding Video Understanding in 4D Motion Evidence]]></title>
       <link>https://govindtank.is-a.dev/blog/grounding-video-understanding-in-4d-motion-evidence</link>

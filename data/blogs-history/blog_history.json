@@ -1,14 +1,14 @@
 {
   "blogs": {
-    "grounding-video-understanding-in-4d-motion-evidence": {
-      "title": "Grounding Video Understanding in 4D Motion Evidence",
-      "date": "January 01, 2027",
+    "generalization-under-imperfect-geometry-an-empirical-study-of-llm-based-robot-coding-agents": {
+      "title": "Generalization Under Imperfect Geometry: An Empirical Study of LLM-Based Robot Coding Agents",
+      "date": "January 02, 2027",
       "tag": "AI",
-      "wordCount": 3611,
+      "wordCount": 3721,
       "status": "published",
       "social": {
-        "short_title": "Grounding Video Understanding in 4D Motion Evidence",
-        "description": "VLMs still miss motion: they can't track how scenes change or link dynamics to questions. Grounding video in 4D motion evidence makes answers physically consistent.",
+        "short_title": "Generalization Under Imperfect Geometry: An Empirical Study...",
+        "description": "options. Option: \"RUAs score high on benchmarks, but grasp points from imperfect geometry break real-world manipulation. This study tests whether LLM-based robot coding agents...",
         "tags": [
           "#Tech",
           "#SoftwareEngineering",
@@ -17,7 +17,7 @@
           "#TechBlog",
           "#Research"
         ],
-        "url": "https://govindtank.github.io/blog/grounding-video-understanding-in-4d-motion-evidence"
+        "url": "https://govindtank.github.io/blog/generalization-under-imperfect-geometry-an-empirical-study-of-llm-based-robot-coding-agents"
       }
     }
   }
